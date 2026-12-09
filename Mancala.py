@@ -1,8 +1,4 @@
 '''
-Arham Siddiqui
-400682644
-Sidda78
-
 This is a game showcasing mancala
 
 A .txt file with a valid mancala board is required.

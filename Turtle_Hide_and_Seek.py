@@ -1,8 +1,4 @@
 '''
-Arham Siddiqui
-Sidda78
-400682644
-
 Computing Assignment 1: A hide and seek game where a player hides a target on the screen and a second player has 4 guesses to find the hidden target
 '''
 

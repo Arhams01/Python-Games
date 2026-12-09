@@ -1,8 +1,4 @@
 '''
-Coded By: Arham Siddiqui
-MacID: Sidda78
-Student #: 400682644
-
 This is a text-based heist game where you break into Area51 to rescue a captive alien. The fate of the alien depends on your decisions and a bit of your luck. Have Fun!
 '''
 
